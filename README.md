@@ -73,3 +73,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-energy-workload-scheduler) | [README](https://github.com/simoouahbiGHALINOA/eco-energy-workload-scheduler#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-energy-workload-scheduler/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Energy Workload Scheduler** - Deterministic energy load scheduling against capacity, power, and deadline constraints.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-energy-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-energy-workload-scheduler/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
