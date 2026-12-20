@@ -1,0 +1,27 @@
+// SPDX-License-Identifier: MIT
+// ECO-SYS repository-specific MongoDB schema for eco-energy-workload-scheduler.
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/client"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+// ECO-SYS repository-specific model for eco-energy-workload-scheduler.
+model EcosysEnergyWorkloadSchedulerScheduledWorkload {
+  id                 String   @id @default(auto()) @map("_id") @db.ObjectId
+  ecosystemProjectId String
+  workloadKey         String
+  status              String
+  priority            Int
+  scheduledFor        DateTime
+  payload             Json?
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, status, scheduledFor])
+  @@map("eco_energy_workload_scheduler_scheduledworkloads")
+}
