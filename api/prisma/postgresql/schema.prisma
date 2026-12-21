@@ -41,3 +41,17 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
+model EcosysEnergyWorkloadSchedulerScheduledWorkload {
+  id                 String   @id @default(cuid())
+  ecosystemProjectId String
+  workloadKey         String
+  status              String
+  priority            Int
+  scheduledFor        DateTime
+  payload             Json?
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, status, scheduledFor])
+  @@map("eco_energy_workload_scheduler_scheduledworkloads")
+}
